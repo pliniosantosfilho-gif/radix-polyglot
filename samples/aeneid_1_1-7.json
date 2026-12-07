@@ -1,0 +1,78 @@
+{
+  "work": "Virgil, Aeneid",
+  "book": 1,
+  "lines_included": "1-7",
+  "zones": {
+    "latin": "the source line",
+    "word_sound": "the line sounded",
+    "gloss": "the words in source order",
+    "root": "the dictionary forms",
+    "english": "the modern line"
+  },
+  "source_text": "Latin text: J. B. Greenough, Boston, 1900 (public domain), from the digital edition of the Perseus Digital Library, Tufts University, shared under a Creative Commons Attribution-ShareAlike license.",
+  "credit": "Candi Press, The Radix Polyglot. Directed and edited by Plínio Bezerra dos Santos Filho, Ph.D.",
+  "lines": [
+    {
+      "line": 1,
+      "latin": "Arma virumque cano, Troiae qui primus ab oris",
+      "word_sound": "Arma virumque canō, Trōiae quī prīmus ab ōrīs",
+      "gloss": "arms · man-and · I-sing · of-Troy · who · first · from · shores",
+      "root": "arma · vir-que · canō · Trōia · quī · prīmus · ab · ōra",
+      "english": "Arms and the man I sing, who first from the shores of Troy"
+    },
+    {
+      "line": 2,
+      "latin": "Italiam, fato profugus, Laviniaque venit",
+      "word_sound": "Ītaliam, fātō profugus, Lāvīniaque venit",
+      "gloss": "Italy · by-fate · exile · Lavinian-and · he-came",
+      "root": "Ītalia · fātum · profugus · Lāvīnius-que · veniō",
+      "english": "came to Italy, an exile by fate, and"
+    },
+    {
+      "line": 3,
+      "latin": "litora, multum ille et terris iactatus et alto",
+      "word_sound": "lītora, multum‿ille‿et terrīs iactātus et altō",
+      "gloss": "shores · much · he · and · on-lands · tossed · and · on-deep",
+      "root": "lītus · multus · ille · et · terra · iactō · et · altus",
+      "english": "to Lavinian shores, much tossed about on lands and on the deep,"
+    },
+    {
+      "line": 4,
+      "latin": "vi superum saevae memorem Iunonis ob iram;",
+      "word_sound": "vī superum saevae memorem Iūnōnis ob īram;",
+      "gloss": "by-force · of-gods-above · cruel · mindful · of-Juno · because-of · wrath",
+      "root": "vīs · superus · saevus · memor · Iūnō · ob · īra",
+      "english": "by the force of the gods above, through the unforgetting wrath of cruel Juno;"
+    },
+    {
+      "line": 5,
+      "latin": "multa quoque et bello passus, dum conderet urbem,",
+      "word_sound": "multa quoque‿et bellō passus, dum conderet urbem,",
+      "gloss": "much · also · and · in-war · having-suffered · until · he-might-found · city",
+      "root": "multus · quoque · et · bellum · patior · dum · condō · urbs",
+      "english": "and much besides he suffered in war, until he should found a city"
+    },
+    {
+      "line": 6,
+      "latin": "inferretque deos Latio, genus unde Latinum,",
+      "word_sound": "īnferretque deōs Latiō, genus unde Latīnum,",
+      "gloss": "he-might-bring-in-and · gods · to-Latium · race · whence · Latin",
+      "root": "īnferō-que · deus · Latium · genus · unde · Latīnus",
+      "english": "and bring his gods to Latium, whence came the Latin race,"
+    },
+    {
+      "line": 7,
+      "latin": "Albanique patres, atque altae moenia Romae.",
+      "word_sound": "Albānīque patrēs, atque‿altae moenia Rōmae.",
+      "gloss": "Alban-and · fathers · and · lofty · walls · of-Rome",
+      "root": "Albānus-que · pater · atque · altus · moenia · Rōma",
+      "english": "and the Alban fathers, and the walls of lofty Rome."
+    }
+  ],
+  "scholia": [
+    {
+      "lemma": "Arma virumque cano",
+      "note": "The poem's first words: arms and the man. Servius: a familiar figure that answers in reverse order, for Virgil tells first of Aeneas' wanderings, then of the war. Conington: not a hendiadys, but first the character of the subject, then the subject itself."
+    }
+  ]
+}

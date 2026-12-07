@@ -1,0 +1,118 @@
+{
+  "work": "Homer, Odyssey",
+  "book": 1,
+  "lines_included": "1-10",
+  "zones": {
+    "greek": "the source line",
+    "word_sound": "the line sounded",
+    "gloss": "the words in source order",
+    "root": "the dictionary forms",
+    "english": "the modern line"
+  },
+  "source_text": "Greek text: A. T. Murray, Loeb Classical Library, 1919 (public domain), from the digital edition of the Perseus Digital Library, Tufts University, shared under a Creative Commons Attribution-ShareAlike license.",
+  "credit": "Candi Press, The Radix Polyglot. Directed and edited by Plínio Bezerra dos Santos Filho, Ph.D.",
+  "lines": [
+    {
+      "line": 1,
+      "greek": "ἄνδρα μοι ἔννεπε, μοῦσα, πολύτροπον, ὃς μάλα πολλὰ",
+      "word_sound": "ándra moi énnepe, moûsa, polýtropon, hòs mála pollà",
+      "gloss": "man·to-me·tell!·O-Muse·of-many-turns·who·very·many",
+      "root": "ἀνήρ · ἐγώ · ἐννέπω · Μοῦσα · πολύς+τρόπος · ὅς · μάλα · πολύς",
+      "english": "Tell me, O Muse, of the man of many turns, who very greatly"
+    },
+    {
+      "line": 2,
+      "greek": "πλάγχθη, ἐπεὶ Τροίης ἱερὸν πτολίεθρον ἔπερσεν·",
+      "word_sound": "plánchthē, epeì Troíēs hieròn ptolíethron épersen",
+      "gloss": "was-driven-to-wander·after·of-Troy·holy·citadel·he-sacked",
+      "root": "πλάζω · ἐπεί · Τροίη · ἱερός · πτόλις · πέρθω",
+      "english": "was driven to wander, after he had sacked the holy citadel of Troy;"
+    },
+    {
+      "line": 3,
+      "greek": "πολλῶν δʼ ἀνθρώπων ἴδεν ἄστεα καὶ νόον ἔγνω,",
+      "word_sound": "pollôn d’ anthrṓpōn íden ástea kaì nóon égnō",
+      "gloss": "of-many·of-men·he-saw·cities·and·mind·he-knew",
+      "root": "πολύς · ἄνθρωπος · ἰδεῖν · ἄστυ · νόος · γιγνώσκω",
+      "english": "of many men he saw the cities and learned their mind,"
+    },
+    {
+      "line": 4,
+      "greek": "πολλὰ δʼ ὅ γʼ ἐν πόντῳ πάθεν ἄλγεα ὃν κατὰ θυμόν,",
+      "word_sound": "pollà d’ hó g’ en póntōi páthen álgea hòn katà thymón",
+      "gloss": "many·in·sea·suffered·griefs·his-own·heart",
+      "root": "πολύς · πόντος · πάσχω · ἄλγος · ἑός · θυμός",
+      "english": "and many griefs he suffered in his heart upon the sea,"
+    },
+    {
+      "line": 5,
+      "greek": "ἀρνύμενος ἥν τε ψυχὴν καὶ νόστον ἑταίρων.",
+      "word_sound": "arnýmenos hḗn te psychḕn kaì nóston hetaírōn",
+      "gloss": "striving-to-win·life·and·homecoming·of-companions",
+      "root": "ἄρνυμαι · ψυχή · [νόστος] · ἑταῖρος",
+      "english": "striving to win his own life and the homecoming of his companions."
+    },
+    {
+      "line": 6,
+      "greek": "ἀλλʼ οὐδʼ ὣς ἑτάρους ἐρρύσατο, ἱέμενός περ·",
+      "word_sound": "all’ oud’ hṑs hetárous errhýsato, hiémenós per",
+      "gloss": "but·not-so·companions·he-saved·though-longing",
+      "root": "ἀλλά · ἕταρος · ῥύομαι · ἵημι+περ",
+      "english": "But even so he saved not his companions, though he longed to;"
+    },
+    {
+      "line": 7,
+      "greek": "αὐτῶν γὰρ σφετέρῃσιν ἀτασθαλίῃσιν ὄλοντο,",
+      "word_sound": "autôn gàr sphetérēisin atasthalíēisin ólonto",
+      "gloss": "by-their-own·recklessnesses·they-perished",
+      "root": "αὐτός · σφέτερος · ἀτασθαλία · ὄλλυμι",
+      "english": "for by their own blind recklessness they perished —"
+    },
+    {
+      "line": 8,
+      "greek": "νήπιοι, οἳ κατὰ βοῦς Ὑπερίονος Ἠελίοιο",
+      "word_sound": "nḗpioi, hoì katà boûs Hyperíonos Ēelíoio",
+      "gloss": "fools·who·devoured·cattle·of-Hyperion·of-Helios",
+      "root": "νήπιος · βοῦς · Ὑπερίων · Ἠέλιος",
+      "english": "fools, who devoured the cattle of Helios Hyperion;"
+    },
+    {
+      "line": 9,
+      "greek": "ἤσθιον· αὐτὰρ ὁ τοῖσιν ἀφείλετο νόστιμον ἦμαρ.",
+      "word_sound": "ḗsthion· autàr ho toîsin apheíleto nóstimon êmar",
+      "gloss": "they-devoured·he·from-them·took-away·homecoming-day",
+      "root": "ἐσθίω · ἀφαιρέω · [νόστιμος] · ἦμαρ",
+      "english": "so he took from them the day of their returning."
+    },
+    {
+      "line": 10,
+      "greek": "τῶν ἁμόθεν γε, θεά, θύγατερ Διός, εἰπὲ καὶ ἡμῖν.",
+      "word_sound": "tôn hamóthen ge, theá, thýgater Diós, eipè kaì hēmîn",
+      "gloss": "from-some-point·O-goddess·daughter·of-Zeus·tell!·also·us",
+      "root": "ἁμόθεν · θεά · θυγάτηρ · Ζεύς · εἶπον · ἐγώ",
+      "english": "of these things, goddess, daughter of Zeus, tell you us also."
+    }
+  ],
+  "scholia": [
+    {
+      "lemma": "πολύτροπον",
+      "note": "“of many turns”: both much-wandered and much-devising; Dindorf’s scholia weigh which governs."
+    },
+    {
+      "lemma": "πτολίεθρον",
+      "note": "epic πτόλις for πόλις, the “citadel”; the Aeolic π‑ kept in the old formula."
+    },
+    {
+      "lemma": "πάθεν · ἄλγεα",
+      "note": "the pathos-words: πάσχω “suffer,” ἄλγος “ache” — the root beneath our -algia."
+    },
+    {
+      "lemma": "νόστος",
+      "note": "“homecoming”; with ἄλγος, the root under nostalgia; recurs at 9."
+    },
+    {
+      "lemma": "ἀτασθαλίῃσιν",
+      "note": "the proem’s moral: men perish by their own reckless folly, not the god’s hand."
+    }
+  ]
+}
